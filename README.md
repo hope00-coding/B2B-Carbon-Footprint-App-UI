@@ -16,17 +16,23 @@ Bu proje, B2B şirketlerin karbon emisyonu takibi için uçtan uca bir veri boru
 ## Temel Özellikler ve Sağlanan İçgörüler
 
 ### 1. Merkezi Gösterge Paneli (Dashboard)
-*(Buraya `DashboardPage.tsx` veya Power BI ekran görüntüsünü ekleyin)*
+
+<img width="904" height="580" alt="1" src="https://github.com/user-attachments/assets/9b43db41-842d-459d-8722-17baf1e3fbe7" />
+
 *   **Ne İşe Yarar:** Toplam karbon ayak izi metriklerini ve aydan aya değişim trendlerini tek bir ekranda toplar.
 *   **İş Değeri:** Yöneticilerin Kapsam 1, 2 ve 3 emisyonlarını yıllık hedeflere kıyasla anlık olarak izlemesine olanak tanır.
 
 ### 2. Otomatik Emisyon Veri Girişi
-*(Buraya `EmissionEntryPage.tsx` ekran görüntüsünü ekleyin)*
+
+<img width="925" height="414" alt="2" src="https://github.com/user-attachments/assets/be137acb-9a16-4353-bc36-91ee039bf7cc" />
+
 *   **Ne İşe Yarar:** Kurumsal departmanlardan gelen ham emisyon verilerinin girişini ve doğrulanmasını standart hale getirir.
 *   **İş Değeri:** Manuel veri girişi hatalarını ortadan kaldırır ve veri toplama sürecindeki operasyonel yükü sıfırlar.
 
 ### 3. Uyumluluk Odaklı Raporlama
-*(Buraya `ReportsPage.tsx` ekran görüntüsünü ekleyin)*
+
+<img width="915" height="421" alt="3" src="https://github.com/user-attachments/assets/231dbf1a-707f-4add-9abd-863581d342d9" />
+
 *   **Ne İşe Yarar:** Sektör ve kaynağa göre karbon çıktısını detaylandıran otomatik, yapılandırılmış raporlar üretir.
 *   **İş Değeri:** Zorunlu ESG uyumluluk raporlarını hazırlamak için harcanan adam-saat maliyetini ciddi oranda düşürerek süreç verimliliği sağlar.
 
